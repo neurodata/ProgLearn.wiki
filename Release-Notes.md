@@ -1,0 +1,11 @@
+# v0.0.3
+
+## Added Features
+1. Added `n_estimators` to LifelongClassificationForests `add_{task, transformer}` functions. This allows each task to have a different number of trees. 
+
+## Bug Fixes
+1. Previously, the default values of all model parameters to LifelongClassification{Forest, Network} `add_{task, transformer}` functions were None. The value of None indicated to use the default model parameter specified in the instantiation of the LifelongClassification{Forest, Network}. But, this meant that a user would be unable to train a new tree transformer to purity (by setting max_depth = None) unless `default_max_depth` was None. This is an undesirable restriction. So, we changed the default value of all model parameters to LifelongClassification{Forest, Network} `add_{task, transformer}` functions to the string "default" - this indicates to use the default model parameter specified in the instantiation of the LifelongClassification{Forest, Network}.
+
+## Documentation Fixes
+1. Previously, many of the docs did not render correctly in Sphinx because they were formatted incorrectly. We fixed this formatting error and now all documentation renders correctly in Sphinx (and thus the web docs).
+
