@@ -5,7 +5,12 @@
 
 ## Bug Fixes
 1. Previously, the default values of all model parameters to LifelongClassification{Forest, Network} `add_{task, transformer}` functions were None. The value of None indicated to use the default model parameter specified in the instantiation of the LifelongClassification{Forest, Network}. But, this meant that a user would be unable to train a new tree transformer to purity (by setting max_depth = None) unless `default_max_depth` was None. This is an undesirable restriction. So, we changed the default value of all model parameters to LifelongClassification{Forest, Network} `add_{task, transformer}` functions to the string "default" - this indicates to use the default model parameter specified in the instantiation of the LifelongClassification{Forest, Network}.
+2. Updated selection of {transformer, voter, decider} data to be without replacement.
 
 ## Documentation Fixes
 1. Previously, many of the docs did not render correctly in Sphinx because they were formatted incorrectly. We fixed this formatting error and now all documentation renders correctly in Sphinx (and thus the web docs).
+
+## Presentation Changes
+1. `transformer_voter_decider_split` was changed to `network_construction_proportion` in network.py
+2. Minimized documentation and Python Package to only expose well-documented, tested functions that are described in the paper
 
