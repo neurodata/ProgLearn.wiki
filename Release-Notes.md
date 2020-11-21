@@ -1,4 +1,7 @@
-# v 0.0.4
+# v0.0.4
+
+## Added Features
+1. Added `ObliqueTreeClassificationTransformer` class to the package, which could transform data from a category to a specialized representation.
 
 # v0.0.3
 
