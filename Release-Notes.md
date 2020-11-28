@@ -1,7 +1,7 @@
 # v0.0.4
 
 ## Added Features
-1. Added `ObliqueTreeClassificationTransformer` class to the package, which could transform data from a category to a specialized representation.
+1. Added `ObliqueTreeClassificationTransformer` class to the package, which modified `TreeClassificationTransformer` to extend beyond axis-aligned splits to oblique splits.
 
 # v0.0.3
 
