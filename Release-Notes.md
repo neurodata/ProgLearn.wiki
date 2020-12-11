@@ -14,6 +14,7 @@
 2. Updated selection of {transformer, voter, decider} data to be without replacement.
 3. Previously, we were encountering issues when the voters across bags would output posteriors of different lengths (caused by only training on a subset of the classes). We manually fixed these to ensure that all voters across bags output the same number of classes, by appending 0's to missing classes in the voter posterior estimates.
 4. Type checked all inputs X, y to {network, forest}.py classes.
+5. Previously, we had a bug that trained deciders on all of the task data (rather than a subset of the data) regardless of `transformer_voter_decider_split`. We fixed this bug to subsample the data when training the decider, if such is specified. 
 
 ## Documentation Fixes
 1. Previously, many of the docs did not render correctly in Sphinx because they were formatted incorrectly. We fixed this formatting error and now all documentation renders correctly in Sphinx (and thus the web docs).
