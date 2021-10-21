@@ -12,5 +12,6 @@
 
 ## Documentation Fixes
 1. Optimize API references.
-2. Updated issue templates.
+2. Update issue templates.
 3. Add `black` format checks for benchmarks & notebooks.
+4. Add attributes to forest & network docstrings
