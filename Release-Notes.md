@@ -1,13 +1,16 @@
-# v0.0.5
+# v0.0.6
 
 ## Added Features
+1. `LifelongClassificationForest` and `LifelongClassificationNetwork` now use attributes & functions from `ClassificationProgressiveLearner`.
+2. Add tests for transformers, forests and networks, increasing code coverage.
+3. `CircleCI` now automatically pushes repo releases to `pip`.
+4. Let `UncertaintyForest` inherit from `LifelongClassificationForest`.
 
 ## Bug Fixes
-1. Changed from `keras` to `tensorflow.keras`.
-2. Remove 2D array check in `NeuralClassificationTransformer`.
+1. Correct `network_construction_proportion` to `default_network_construction_proportion` in `LifelongClassificationNetwork.add_task`.
+2. Update `keras` imports for notebooks.
 
 ## Documentation Fixes
-1. Separated notebooks into `experiments` & `tutorials`.
-2. Optimized API references & removed internal functions.
-3. Added `CITATION.cff` for software citations.
-4. Updated `Zenodo` badge.
+1. Optimize API references.
+2. Updated issue templates.
+3. Add `black` format checks for benchmarks & notebooks.
