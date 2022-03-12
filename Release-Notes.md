@@ -1,17 +1,12 @@
-# v0.0.6
+# v0.0.7
 
 ## Added Features
-1. `LifelongClassificationForest` and `LifelongClassificationNetwork` now use attributes & functions from `ClassificationProgressiveLearner`.
-2. Add tests for transformers, forests and networks, increasing code coverage.
-3. `CircleCI` now automatically pushes repo releases to `pip`.
-4. Let `UncertaintyForest` inherit from `LifelongClassificationForest`.
+1. Include `python` 3.9 compatibility checks
+2. Add new experiment & tutorial notebooks
 
 ## Bug Fixes
-1. Correct `network_construction_proportion` to `default_network_construction_proportion` in `LifelongClassificationNetwork.add_task`.
-2. Update `keras` imports for notebooks.
+1. Fix `black` formatting on notebooks
 
 ## Documentation Fixes
-1. Optimize API references.
-2. Update issue templates.
-3. Add `black` format checks for benchmarks & notebooks.
-4. Add attributes to forest & network docstrings
+1. Optimize package dependencies in `requirements.txt`
+2. Update algorithm descriptions to `Synergistic Forests (SynF)` and `Synergistic Networks (SynN)`
