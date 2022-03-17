@@ -5,7 +5,7 @@
 2. Add new experiment & tutorial notebooks
 
 ## Bug Fixes
-1. Fix `black` formatting on notebooks
+1. Fix `black` formatting on notebooks & scripts
 
 ## Documentation Fixes
 1. Optimize package dependencies in `requirements.txt`
